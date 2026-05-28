@@ -1,0 +1,6 @@
+streamlit
+pandas
+requests
+gtfs-realtime-bindings
+protobuf
+plotly
